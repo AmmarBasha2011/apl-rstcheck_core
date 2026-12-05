@@ -1,0 +1,20 @@
+{
+  "name": "rstcheck_core",
+  "package": "rstcheck-core",
+  "version": "1.0.0",
+  "title": "مكتبة rstcheck_core — مكتبة rstcheck_core للغة APL للغة APL",
+  "description": "مكتبة rstcheck_core للغة APL. كلمات عربية للغة APL تلف حزمة rstcheck_core.",
+  "entry": "rstcheck_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rstcheck-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rstcheck_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rstcheck_core"
+}
